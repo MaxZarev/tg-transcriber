@@ -1,0 +1,6 @@
+# Только для разработки и тестов. В Docker-образ не ставится.
+# torch и gigaam для тестов не нужны (модель и Deepgram замоканы); нужен ffmpeg в PATH.
+-r requirements.txt
+numpy==2.5.4
+pytest>=9.2.0
+pytest-asyncio>=1.4.1

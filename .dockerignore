@@ -1,0 +1,15 @@
+.git
+.worktrees
+.venv
+.env
+.env.*
+!.env.example
+.test-db-url
+*.session
+*.session-journal
+__pycache__
+.pytest_cache
+.DS_Store
+tests
+requirements-dev.txt
+uv.lock

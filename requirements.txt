@@ -1,0 +1,7 @@
+python-telegram-bot>=22.8
+asyncpg>=0.32.0
+openai>=2.24.0
+deepgram-sdk>=6.0.1
+python-dotenv>=1.2.2
+certifi>=2026.10.19  # eMudhra: свежие корневые сертификаты
+regex>=2026.11.9  # регулярки автоответов с ограничением времени
